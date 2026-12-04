@@ -176,3 +176,130 @@ img {
   margin-left: auto;
   margin-right: auto;
 }
+
+
+/* ----- recommencer ----- */
+
+.message {
+  display: none;
+  text-align: center;
+  color: #f4c04f;
+  background-color: #163c40;
+  border: 1px solid #f4c04f;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 20px auto;
+  max-width: 400px;
+  font-weight: bold;
+}
+
+#restart {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  background-color: #f4c04f;
+  color: #0a2226;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#restart:hover {
+  background-color: #ffe08a;
+}
+
+
+/* ----- rotation ----- */
+
+.board {
+  transition: transform 1s ease-in-out;
+}
+
+
+#victoire {
+  display: none;
+  text-align: center;
+  margin-top: 25px;
+  padding: 20px;
+}
+
+#victoire h2 {
+  color: #f4c04f;
+  margin-bottom: 10px;
+}
+
+#niveauSuivant {
+  margin-top: 15px;
+  padding: 12px 25px;
+  background-color: #f4c04f;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.cell {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.cell img {
+  width: 57%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ----- victoire final ----- */
+
+.board {
+  position: relative;
+}
+
+#endgame {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(3, 15, 18, 0.96);
+  z-index: 1000;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  gap: 12px;
+}
+
+#endgame h1 {
+  color: #f4c04f;
+  font-size: 32px;
+}
+
+#endgame h2 {
+  color: #f5ecd3;
+  font-size: 20px;
+}
+
+#endgame p {
+  color: #8fa9a6;
+}
+
+#endgame img {
+  width: 150px;
+  max-width: 40%;
+}
+
+#rejouer {
+  margin-top: 15px;
+  padding: 12px 25px;
+  background-color: #f4c04f;
+  color: #0a2226;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
