@@ -36,27 +36,37 @@
 <main>
     <section class="level-head">
         <div>
-            <span class="eyebrow">Niveau 01 · Premiers reflets</span>
+            <span class="eyebrow" id="nomNiveau"></span>
             <h1>Le temple du miroir</h1>
+            <p id="objectifNiveau"></p>
         </div>
         <p>Traverse la faille et apprends à diriger Spiderman dans le monde inversé.</p>
+        <p>Aide Spider-Man à traverser la ville et à retrouver MJ. Attention aux ennemis et aux pièges sur ton chemin</p>
     </section>
 
     <section class="stage">
         <div class="board-panel">
             <div class="board-panel__bar">
-                <span><i class="dot"></i>Niveau 1 / 3</span>
-                <span>Temple à l’endroit</span>
+                <span><i class="dot"></i><span id="numero">Niveau 1 / 3</span></span>
+                <span id="but">Retrouve MJ</span>
             </div>
             <div class="board">
                 <div class="cell">
-                    <img src="assets/img/spiderman2.png" alt="Spider-Man">
+                    <img class="player" src="assets/img/spiderman2.png" alt="Spider-Man">
                 </div>
                 <div class="cell"></div>
-                <div class="cell"></div>
-                <div class="cell"></div>
-                <div class="cell"></div>
-                <div class="cell"></div>
+                <div class="cell">
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
+                <div class="cell">  
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
+                <div class="cell">                    
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
+                <div class="cell">
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
                 <div class="cell"></div>
                 <div class="cell"></div>
                 <div class="cell"></div>
@@ -71,19 +81,31 @@
                 <div class="cell"></div>
                 <div class="cell"></div>
                 <div class="cell"></div>
-                <div class="cell"></div>
+                <div class="cell">
+                    <img src="assets/img/venom.png" alt="Venom">
+                </div>
                 <div class="cell"></div>
                 <div class="cell"></div>
                 <!------------------20------------------------->
                 <div class="cell"></div>
-                <div class="cell"></div>
-                <div class="cell"></div>
+                <div class="cell">
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
+                <div class="cell">
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
                 <div class="cell">
                     <img src="assets/img/Norman Osborn - SPIDERMAN-Photoroom.png" alt="Fire">
                 </div>
-                <div class="cell"></div>
-                <div class="cell"></div>
-                <div class="cell"></div>
+                <div class="cell">                     
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
+                <div class="cell">
+                    <img src="assets/img/venom.png" alt="Venom">
+                </div>
+                <div class="cell">
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
                 <div class="cell"> 
                     <img src="assets/img/Norman Osborn - SPIDERMAN-Photoroom.png" alt="Fire">
                 </div>
@@ -92,33 +114,74 @@
                 <!------------------30------------------------->
                 <div class="cell"></div>
                 <div class="cell"></div>
-                <div class="cell"></div>
+                <div class="cell">                   
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
                 <div class="cell"></div>
                 <div class="cell">
                     <img src="assets/img/fire.png" alt="Fire">
                 </div>
-                <div class="cell"></div>
-                <div class="cell"></div>
-                <div class="cell"></div>
-                <div class="cell"></div>
+                <div class="cell">
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
+                <div class="cell">
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
+                <div class="cell">
+                    <img src="assets/img/venom.png" alt="Venom">
+                </div>
+                <div class="cell">
+                    <img src="assets/img/venom.png" alt="Venom">
+                </div>
                 <div class="cell"></div>
                 <!------------------40------------------------->
                 <div class="cell"></div>
                 <div class="cell"></div>
-                <div class="cell"></div>
-                <div class="cell"></div>
-                <div class="cell"></div>
-                <div class="cell"></div>
+                <div class="cell">
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
                 <div class="cell"></div>
                 <div class="cell">
-                     <img src="assets/img/Spider-Man and MJ-Photoroom.png">
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
+                <div class="cell">
+                    <img src="assets/img/venom2.png" alt=Venom2>
+                </div>
+                <div class="cell"></div>
+                <div class="cell arrivee">
+                    <img src="assets/img/Spider-Man and MJ-Photoroom.png" alt="Spider-Man et MJ">
                 </div>
                 <!------------------48------------------------->
             </div>
+
+
+            <div id="endgame">
+                <h1>VICTOIRE FINALE !</h1>
+                <h2>LE BOUFFON VERT EST VAINCU !</h2>
+                <img src="assets/img/mj and spiderman.jpg" alt="Spider-Man et MJ">
+                <h2>MJ EST SAUVÉE ! </h2>
+                <p>Après tous ces dangers, Spider-Man a enfin retrouvé MJ.</p>
+                <h2>FIN DE MIRROR QUEST </h2>
+                <button id="rejouer">REJOUER</button>
+            </div>
+
+            <div id="victoire">
+                <h2>MISSION RÉUSSIE ! 🕷️</h2>
+                <p>Spider-Man a retrouvé MJ !</p>
+                <button id="niveauSuivant">Niveau suivant</button>
+            </div> 
+
+
+
+            <div id="message" class="message"></div>
+            <button id="restart">Recommencer</button>
         </div>    
     </section>
 
 </main>
+
+<script src="assets/js/level.js"></script>
+<script src="assets/js/index.js"></script>
 
 </body>
 </html>
